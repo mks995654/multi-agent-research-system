@@ -121,7 +121,7 @@ Tracing is used to inspect:
 
 A typical traced execution follows:
 
-`
+```
 multi_agent_request
 |
 +-- router
@@ -131,11 +131,11 @@ multi_agent_request
 +-- weather
 |
 +-- synthesis
-``
+```
 
 Detailed trace screenshots and analysis are available in:
 
-`docs/langsmith/`
+```docs/langsmith/```
 
 ## Evaluation Strategy
 
@@ -170,7 +170,7 @@ both
 
 Expected execution:
 
-`
+```
 Router
   |
   v
@@ -184,7 +184,7 @@ Synthesis
   |
   v
 Final Answer
-``
+```
 
 ## Technology Stack
 
