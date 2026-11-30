@@ -17,7 +17,7 @@ The system uses **LangGraph** for orchestration and state management and **LangS
 
 ## Architecture
 
-`
+```
                     User Query
                         |
                         v
@@ -43,7 +43,7 @@ The system uses **LangGraph** for orchestration and state management and **LangS
                         |
                         v
                    Final Answer
-``
+```
 
 ## Routing Strategy
 
