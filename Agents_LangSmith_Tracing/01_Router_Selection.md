@@ -49,11 +49,10 @@ The user is planning an outdoor client meeting in Chennai and requires current t
 **Expected Route:** `weather`  
 **Observed Route:** `weather`  
 **Observed Router Latency:** 0.28s  
-**Result:** ✅ PASS
+**Result:** PASS
 
 The router correctly identified that the request requires current weather information and selected the Weather Agent workflow without unnecessarily selecting the research path.
 
-*A potentially unsafe link has been removed*
 
 ---
 
@@ -65,11 +64,10 @@ The user is evaluating LangGraph for a production-oriented multi-agent applicati
 **Expected Route:** `research`  
 **Observed Route:** `research`  
 **Observed Router Latency:** 0.33s  
-**Result:** ✅ PASS
+**Result:** PASS
 
 The router correctly recognized that the request depends on current external information and selected the Research Agent workflow.
 
-*A potentially unsafe link has been removed*
 
 ---
 
@@ -81,11 +79,10 @@ The user is planning a business trip to London and asks for both research on maj
 **Expected Route:** `both`  
 **Observed Route:** `both`  
 **Observed Router Latency:** 0.23s  
-**Result:** ✅ PASS
+**Result:** PASS
 
 The router correctly identified two independent requirements in the same prompt and selected the combined workflow instead of routing the request exclusively to either Research or Weather.
 
-*A potentially unsafe link has been removed*
 
 ---
 
@@ -97,11 +94,10 @@ The user wants current information about Singapore's attractiveness for technolo
 **Expected Route:** `both`  
 **Observed Route:** `both`  
 **Observed Router Latency:** 0.32s  
-**Result:** ✅ PASS
+**Result:** PASS
 
 The router successfully detected the mixed intent and selected the combined Research + Weather workflow.
 
-*A potentially unsafe link has been removed*
 
 ---
 
@@ -142,5 +138,3 @@ The four-case baseline confirms that the router successfully handled all three s
 All four observed routing decisions matched their predefined expectations.
 
 This validation establishes the routing layer as a working baseline. End-to-end execution is evaluated separately to verify that the selected agents invoke the correct tools, external data is retrieved successfully, worker outputs are synthesized correctly, and the final response remains grounded in the retrieved information.
-
-See `02_End_to_End_Execution_Traces.md` for the complete workflow trace analysis.
